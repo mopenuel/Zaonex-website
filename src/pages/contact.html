@@ -1,0 +1,84 @@
+<!--
+title: Contact & Request a Quote | Zaonex Agritrade
+description: Request a quote for Tanzanian agricultural exports. Contact the Zaonex Agritrade export desk by form, phone, WhatsApp or email — we reply within 24 hours.
+page: contact
+og_image: assets/images/regions/tea-estate-southern-highlands-1100.webp
+page_scripts: <script src="assets/js/contact.js" defer></script>
+-->
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-media"><img src="assets/images/regions/tea-estate-southern-highlands-1100.webp" srcset="assets/images/regions/tea-estate-southern-highlands-640.webp 640w, assets/images/regions/tea-estate-southern-highlands-1100.webp 1100w, assets/images/regions/tea-estate-southern-highlands-1920.webp 1920w" sizes="100vw" alt="" width="1100" height="731" fetchpriority="high" /></div>
+      <div class="container hero-intro">
+        <ol class="breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+        <h1>Let's start a conversation</h1>
+        <p>International buyer, importer, food manufacturer or trade partner — our export desk replies within 24 hours.</p>
+      </div>
+    </section>
+
+    <section class="section section--pattern" aria-label="Contact details and enquiry form">
+      <div class="container contact-layout">
+        <div data-reveal="left">
+          <p class="eyebrow">Get in touch</p>
+          <h2 style="font-size:var(--fs-xl)">Talk to our export desk</h2>
+          <p class="lead" style="margin-top:.75rem">For the fastest quote, include the product, quantity, packaging and destination port.</p>
+
+          <ul class="contact-list">
+            <li class="contact-item"><span class="icon-badge">{{icon location}}</span><div><div class="contact-label">Head office</div><div class="contact-value">{{address}}</div></div></li>
+            <li class="contact-item"><span class="icon-badge">{{icon phone}}</span><div><div class="contact-label">Phone</div><div class="contact-value"><a href="tel:{{phone_href}}">{{phone}}</a></div></div></li>
+            <li class="contact-item"><span class="icon-badge">{{icon whatsapp}}</span><div><div class="contact-label">WhatsApp</div><div class="contact-value"><a href="https://wa.me/{{whatsapp_href}}" target="_blank" rel="noopener">{{whatsapp}}</a></div></div></li>
+            <li class="contact-item"><span class="icon-badge">{{icon email}}</span><div><div class="contact-label">Email</div><div class="contact-value"><a href="mailto:{{email}}">{{email}}</a><br /><a href="mailto:{{email_export}}">{{email_export}}</a></div></div></li>
+          </ul>
+
+          <div class="hours">{{icon clock}}<div><strong>Business hours</strong><br />{{hours_week}}<br />{{hours_sat}}</div></div>
+        </div>
+
+        <div class="form-card" data-reveal="right" data-form-card>
+          <h2>Request a quote</h2>
+          <p>Fields marked <span class="text-gold">*</span> are required.</p>
+
+          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="f3b61b74-da4c-4b5e-af0f-ab29d1e4a392" />
+            <input type="hidden" name="from_name" value="Zaonex Website" />
+            <input type="hidden" name="subject" value="New website enquiry" />
+            <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="form-grid">
+              <div class="field"><label for="first_name">First name <span class="req">*</span></label><input id="first_name" name="first_name" type="text" autocomplete="given-name" required /><span class="field-error" aria-live="polite"></span></div>
+              <div class="field"><label for="last_name">Last name <span class="req">*</span></label><input id="last_name" name="last_name" type="text" autocomplete="family-name" required /><span class="field-error" aria-live="polite"></span></div>
+              <div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required /><span class="field-error" aria-live="polite"></span></div>
+              <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 234 567 8900" /><span class="field-error" aria-live="polite"></span></div>
+              <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization" /></div>
+              <div class="field"><label for="country">Country</label><input id="country" name="country" type="text" autocomplete="country-name" /></div>
+              <div class="field"><label for="interest">I am interested in <span class="req">*</span></label>
+                <select id="interest" name="interest" required>
+                  <option value="">Select an option</option>
+                  <option>Export / wholesale quote</option>
+                  <option>Bulk supply contract</option>
+                  <option>Product samples</option>
+                  <option>Partnership</option>
+                  <option>Site visit</option>
+                  <option>General enquiry</option>
+                </select><span class="field-error" aria-live="polite"></span></div>
+              <div class="field"><label for="products">Product(s)</label><input id="products" name="products" type="text" placeholder="e.g. Cashew nuts, sesame" list="product-list" />
+                <datalist id="product-list"><option value="Arabica Coffee"></option><option value="Tea"></option><option value="Raw Cashew Nuts"></option><option value="Zanzibar Cloves"></option><option value="White Sesame"></option><option value="Sunflower Seeds"></option><option value="Pigeon Peas"></option><option value="Chickpeas"></option><option value="White Maize"></option><option value="Yellow Maize"></option><option value="Rice"></option><option value="Sorghum"></option><option value="Hass Avocados"></option><option value="Fresh Ginger"></option></datalist></div>
+              <div class="field"><label for="quantity">Estimated quantity</label><input id="quantity" name="quantity" type="text" placeholder="e.g. 2 × 20ft containers" /></div>
+              <div class="field"><label for="port">Destination port</label><input id="port" name="destination_port" type="text" placeholder="e.g. Jebel Ali, UAE" /></div>
+              <div class="field field--full"><label for="message">Message <span class="req">*</span></label><textarea id="message" name="message" required placeholder="Specifications, packaging, Incoterms, delivery window…"></textarea><span class="field-error" aria-live="polite"></span></div>
+              <div class="form-foot">
+                <button class="btn btn--block" type="submit" data-submit>{{icon send}} <span>Send enquiry</span></button>
+                <p class="form-status" role="alert" data-form-status></p>
+                <p class="form-privacy">We only use your details to respond to this enquiry.</p>
+              </div>
+            </div>
+          </form>
+
+          <div class="form-success" tabindex="-1" data-form-success>
+            <svg class="success-sprout" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M32 60V30" /><path d="M32 40c-10 0-17-7-18-18 11 0 18 7 18 18Z" /><path d="M32 32c1-11 8-18 19-19 0 11-8 19-19 19Z" /></svg>
+            <h3>Thank you — your enquiry is planted!</h3>
+            <p>Our export team will be in touch within 24 hours. For anything urgent, message us on WhatsApp.</p>
+            <a class="btn btn--gold" href="https://wa.me/{{whatsapp_href}}" target="_blank" rel="noopener">{{icon whatsapp-solid}} WhatsApp us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>

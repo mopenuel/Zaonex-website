@@ -1,0 +1,30 @@
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="{{name}} — home">
+        <img class="brand-color" src="assets/images/brand/zaonex-logo.svg" alt="Zaonex Agritrade" width="102" height="58" />
+        <img class="brand-light" src="assets/images/brand/zaonex-logo-light.svg" alt="" width="102" height="58" aria-hidden="true" />
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        {{icon menu icon-open}}
+        {{icon close icon-close}}
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" data-nav="index">Home</a></li>
+          <li><a class="nav-link" href="about.html" data-nav="about">About</a></li>
+          <li><a class="nav-link" href="products.html" data-nav="products">Products</a></li>
+          <li><a class="nav-link" href="services.html" data-nav="services">Export Services</a></li>
+          <li><a class="nav-link" href="gallery.html" data-nav="gallery">Gallery</a></li>
+          <li><a class="nav-link" href="contact.html" data-nav="contact">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-cta">
+          <a class="btn btn--gold btn--block" href="contact.html">Request a Quote {{icon arrow-right}}</a>
+          <a class="btn btn--outline btn--block" href="https://wa.me/{{whatsapp_href}}" target="_blank" rel="noopener">{{icon whatsapp-solid}} Chat on WhatsApp</a>
+        </div>
+      </nav>
+
+      <a class="btn btn--gold btn--sm header-cta" href="contact.html">Request a Quote</a>
+    </div>
+  </header>

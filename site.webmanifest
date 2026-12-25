@@ -1,0 +1,9 @@
+{
+  "name": "Zaonex Agritrade Company Limited",
+  "short_name": "Zaonex",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f4ec",
+  "theme_color": "#0b2e1d",
+  "icons": [{ "src": "assets/images/brand/zaonex-mark.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
